@@ -45,8 +45,7 @@ Strengths and Interest :  I have interest in web development t,and my strength P
 
 GitHub Username: RoshiniNwmsu 
 
-GitHub Link: https://github.com/
-RoshiniNwmsu
+GitHub Link: https://github.com/RoshiniNwmsu
 
 Strengths and Interest : I have ability to self-study and enhance programming skills outside of formal education, showcasing dedication and self-motivation and i have interst in
 exploratory testing to discover hidden issues and gain a deeper understanding of the software's behavior.
