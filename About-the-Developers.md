@@ -34,3 +34,10 @@ GitHub Username: s559152
 GitHub Link: https://github.com/s559152
 
 Strengths: I have strong problem-solving abilities and can quickly develop challenging mathematical complexities in a variety of scenarios. My ability to apply complex mathematical ideas equips me to evaluate and handle real-world problems, which leads to the development of useful and successful solutions that have a significant influence.
+
+### Sarvani Pera
+
+GitHub Username: sarvanipera
+
+GitHub Link: https://github.com/sarvanipera
+Strengths and Interest :  I have interest in web development t,and my strength Positive Attitude: Emphasize your positive attitude and willingness to take on challenges. Employers value candidates who bring enthusiasm and a can-do attitude to the team.
