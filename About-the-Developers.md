@@ -24,8 +24,7 @@ GitHub Username: sireeshachowdary32
 
 GitHub Link: https://github.com/sireeshachowdary32
 
-Strengths and Interest :  Good knowledge  in  developing  java applications  by  using Spring, Spring Boot, Hibernate, Jdbc.
-
+Strengths and Interest :  I am good in application development by using java Framework Technologies like Java, Spring, Spring Boot, Spring MVC Hibernate, Jdbc. I have excelled in Object Oriented Programing course.I want to be  full stock  java  engineer  but  as  of  today I  had  work  exposure  on  backend  so I want to  improve  my  skills in  java script, NodeJS  and React to  to fit  in my  future role. : I’m interested  to work on  data science and Phyton.
 
 ### Yaramala Shilpa
 
