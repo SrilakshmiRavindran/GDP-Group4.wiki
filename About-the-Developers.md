@@ -8,3 +8,12 @@ Welcome to the GDP-Group4 wiki!
 
 **Strengths and Interests:** I have ability to work under peer pressure without getting stressed and anxious. I have worked with highly experienced stakeholders of company under my intern program and got to learn great managerial and technical skills.
 I’m passionate about Python by which eventually I will get landed into a python and work on Artificial Intelligence, AI has really got me thinking and I’m really interested to learn and work on it. 
+
+
+### Priyanka Bolem
+
+GitHub Username: Priyankabolem
+
+GitHub Link: https://github.com/Priyankabolem/Wholesale-System-Android-Team4.git
+
+Strengths: I’m good at creativity and problem-solving abilities and effective communication. Additionally, I’m interested in continuous learning and being up to date will enhance my skills and getting better chances. Areas of improvement: I think I need to improve my coding and algorithm structures to handle complex problems. Areas of interest: I’m interested in analyzing and visualizing data and creating dashboards and analyzing trends using different techniques. External experience and skills (languages or frameworks not taught at Northwest, etc): Learned C, SQL and practiced some languages.
