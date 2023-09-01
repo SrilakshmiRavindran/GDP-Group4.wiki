@@ -40,3 +40,13 @@ GitHub Username: sarvanipera
 
 GitHub Link: https://github.com/sarvanipera
 Strengths and Interest :  I have interest in web development t,and my strength Positive Attitude: Emphasize your positive attitude and willingness to take on challenges. Employers value candidates who bring enthusiasm and a can-do attitude to the team.
+
+### Roshini Bikkina 
+
+GitHub Username: RoshiniNwmsu 
+
+GitHub Link: https://github.com/
+RoshiniNwmsu
+
+Strengths and Interest : I have ability to self-study and enhance programming skills outside of formal education, showcasing dedication and self-motivation and i have interst in
+exploratory testing to discover hidden issues and gain a deeper understanding of the software's behavior.
