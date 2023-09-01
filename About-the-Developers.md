@@ -17,3 +17,13 @@ GitHub Username: Priyankabolem
 GitHub Link: https://github.com/Priyankabolem/Wholesale-System-Android-Team4.git
 
 Strengths: I’m good at creativity and problem-solving abilities and effective communication. Additionally, I’m interested in continuous learning and being up to date will enhance my skills and getting better chances. Areas of improvement: I think I need to improve my coding and algorithm structures to handle complex problems. Areas of interest: I’m interested in analyzing and visualizing data and creating dashboards and analyzing trends using different techniques. External experience and skills (languages or frameworks not taught at Northwest, etc): Learned C, SQL and practiced some languages.
+
+### Sireesha Mamillapalli
+
+GitHub Username: sireeshachowdary32
+
+GitHub Link: https://github.com/sireeshachowdary32
+
+Strengths and Interest :  Good knowledge  in  developing  java applications  by  using Spring, Spring Boot, Hibernate, Jdbc.
+
+
