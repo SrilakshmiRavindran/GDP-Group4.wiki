@@ -27,3 +27,10 @@ GitHub Link: https://github.com/sireeshachowdary32
 Strengths and Interest :  Good knowledge  in  developing  java applications  by  using Spring, Spring Boot, Hibernate, Jdbc.
 
 
+### Yaramala Shilpa
+
+GitHub Username: s559152
+
+GitHub Link: https://github.com/s559152
+
+Strengths: I have strong problem-solving abilities and can quickly develop challenging mathematical complexities in a variety of scenarios. My ability to apply complex mathematical ideas equips me to evaluate and handle real-world problems, which leads to the development of useful and successful solutions that have a significant influence.
