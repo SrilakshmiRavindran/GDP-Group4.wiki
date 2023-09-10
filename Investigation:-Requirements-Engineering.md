@@ -4,7 +4,30 @@
 
 A crucial step in the software development lifecycle is requirements engineering (RE). It includes gathering, compiling, and evaluating software needs from a range of sources. These requirements are checked for accuracy, confirmed, and consistency. With the use of specialist tools, stakeholder communication and change management are essential. Achieving effective RE is crucial to avoiding project delays, delivering software that is in line with stakeholder and user expectations, and avoiding expensive development issues.
 
-2)In an agile/iterative software development setting, will you undergo this process once or multiple times?
+2. In an agile/iterative software development setting, will you undergo this process once or multiple times?
 
 A)Software requirements engineering (RE) is a repeating process in agile or iterative software development. It places greater importance on adaptability than the strict waterfall model. High-level needs are initially established, but iterations lead to the development of precise specifications. For flexible projects, each iteration incorporates a mini-RE process to ensure ongoing adaptation to shifting project objectives and user feedback.
+
+3. What are the different requirements engineering activities?  Who takes part in those activities?
+
+Several crucial tasks make up requirements engineering (RE), and various stakeholders often take part in these activities. Depending on the project and the development approach use several activities and people may be involved. The main RE activities and individuals participating are listed below:
+Elicitation:
+Elicitation uses approaches like interviews, surveys, and workshops to collect needs from stakeholders including end users and subject matter experts. involves architects and business analysts.
+Documentation:
+To ensure that everyone understands the requirements, documentation makes clear records of them. Business and system analysts employ a variety of formats, such as use cases and documentation.
+Analysis:
+Analysis resolves conflicts by assessing criteria for completeness, consistency, and viability. involves architects, developers, business analysts, and system analysts, architects, and developers participate. fits the objectives of the project.
+Traceability:
+Linking specifications, designs, and testing to track progress. to guarantee complete alignment, managed by business analysts, architects, and testers.
+Communication:
+Meetings, reports, and reviews are all part of communication, which is essential for alignment with stakeholders. by business analysts, communication coordinators, and project managers.
+Tools:
+Team members including analysts, project managers, and architects can organize and track requirements more efficiently with the use of specialized software solutions.
+Prioritization:
+The value of requirements for well-informed implementation decisions is determined by prioritization. Participants in the process include stakeholders including product owners, business analysts, and project managers.
+Validation and Verification:
+Verification guarantees alignment with system design while validation determines whether requirements satisfy stakeholder needs. involves business analysts, developers, quality control, and testers.
+Change Management:
+Modifications to requirements, evaluation, documentation, and approval of changes are handled by change management. involves a board that includes stakeholders, project managers, analysts, and architects.
+
 
