@@ -32,12 +32,23 @@ Modifications to requirements, evaluation, documentation, and approval of change
 
 
 4)Define each of the participants in the above activities (example: developer, stakeholder).
+
 a)Business analysts collect and record stakeholder requirements to guarantee a thorough comprehension of user requirements and corporate goals.
 System analysts ensure clarity and completeness while creating thorough records of requirements, including papers, user stories, and prototypes.
 Architects contribute to the creation of the high-level structure of the system by ensuring the completeness, consistency, and feasibility of requirements.
 In Agile, Product Owners rank requirements in order of business importance and project limitations, helping to direct development attention.
 Working with testers and developers, QA engineers validate requirements to ensure they are in line with user expectations and confirm compatibility with system architecture.
 Project managers, business analysts, system architects, and stakeholders make up the Change Control Board, which evaluates and authorizes requirement changes. ensures compliance with project objectives.
+
+5. For each of the roles in the above two questions, identify who fills those roles (for example, your team is the developer(s), etc).  Remember that one person/group can play multiple roles!
+
+Shilpa is a business analyst, and one of her responsibilities is to actively collect and document stakeholder requirements to guarantee a thorough understanding of both user demands and larger corporate goals.
+Sarvani, a system analyst, oversees making sure that the required documentation is thorough and easy to understand. User stories, prototypes, and other sorts of textual documentation are included in this.
+Priya, the system's architect, is essential in determining the core structure of the system by ensuring that the requirements are not just complete but also logical and workable. In order to accomplish this, the system's overall structure must be designed and checked to see if it complies with the given requirements.
+Roshni oversees prioritizing needs according to their importance to the business and considering project restrictions within the Agile framework. The development efforts are guided and focused on the project's most important components thanks to this prioritizing.
+Sri Lakshmi works closely with testing groups and developers to carry out requirement validation. Her main objective is to make sure that the requirements not only satisfy user expectations but also effortlessly fit into the design of the system, assuring overall functionality and compatibility.
+Sireesha establishes the Change Control Board in collaboration with business analysts, system architects, and project stakeholders in her role as project manager. This board oversees evaluating and approving changes to the project's specifications in order to guarantee that all alterations are consistent with the project's standards and objectives.
+
 
 
 
