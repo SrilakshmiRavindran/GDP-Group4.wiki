@@ -31,3 +31,13 @@ Change Management:
 Modifications to requirements, evaluation, documentation, and approval of changes are handled by change management. involves a board that includes stakeholders, project managers, analysts, and architects.
 
 
+4)Define each of the participants in the above activities (example: developer, stakeholder).
+a)Business analysts collect and record stakeholder requirements to guarantee a thorough comprehension of user requirements and corporate goals.
+System analysts ensure clarity and completeness while creating thorough records of requirements, including papers, user stories, and prototypes.
+Architects contribute to the creation of the high-level structure of the system by ensuring the completeness, consistency, and feasibility of requirements.
+In Agile, Product Owners rank requirements in order of business importance and project limitations, helping to direct development attention.
+Working with testers and developers, QA engineers validate requirements to ensure they are in line with user expectations and confirm compatibility with system architecture.
+Project managers, business analysts, system architects, and stakeholders make up the Change Control Board, which evaluates and authorizes requirement changes. ensures compliance with project objectives.
+
+
+
