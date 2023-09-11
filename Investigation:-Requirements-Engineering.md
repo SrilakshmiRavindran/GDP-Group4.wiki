@@ -49,6 +49,10 @@ Roshni oversees prioritizing needs according to their importance to the business
 Sri Lakshmi works closely with testing groups and developers to carry out requirement validation. Her main objective is to make sure that the requirements not only satisfy user expectations but also effortlessly fit into the design of the system, assuring overall functionality and compatibility.
 Sireesha establishes the Change Control Board in collaboration with business analysts, system architects, and project stakeholders in her role as project manager. This board oversees evaluating and approving changes to the project's specifications in order to guarantee that all alterations are consistent with the project's standards and objectives.
 
+6)Define functional requirement.
+A)When developing a system, functional requirements specify in detail what the system must be able to perform to satisfy user needs. They include clearly presented features, interactions, and functions. Functional requirements comprise user-centric components such as use cases, inputs, outputs, interface design, business rules, data handling, integration criteria, performance measurements, error handling, access control, reporting, and security. In order to ensure that the system meets user expectations, these specifications serve as the foundation for system design, development, and testing. They are essential in helping stakeholders understand the system's intended operation and conveying project goals to them.
+
+
 
 
 
