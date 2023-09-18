@@ -10,6 +10,7 @@ Functional Requirements for Wholesale System Android Application
 7. An optional animation MAY be included during authentication.
 
 **Product Catalog:**
+
 8. The system MUST allow users to browse wholesale products.
 9. Product information (name, price, description) MUST be displayed.
 10. Users MUST be able to search for products by name or category.
@@ -19,17 +20,20 @@ Functional Requirements for Wholesale System Android Application
 14. Users MUST be able to adjust the quantity in the shopping cart.
 
 **Order Management:**
+
 15. Users MUST be able to place orders for selected products.
 16. Confirmation prompts MUST be displayed before finalizing orders.
 17. An order summary MUST be presented before submission.
 18. Users MUST receive order confirmation emails.
 
 **User Experience:**
+
 19. The system SHOULD have user-friendly navigation and menus.
 20. User feedback mechanisms SHOULD be implemented.
 21. Secure communication protocols SHOULD be used to protect user data.
 
 **Additional Features:**
+
 22. Users MAY be able to track order status.
 23. Personalized product recommendations MAY be provided.
 24. In-app notifications MAY be offered for order updates and promotions.
