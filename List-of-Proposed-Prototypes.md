@@ -1,6 +1,6 @@
 **## Wholesale System:** 
 
-### To make sure the application fulfils wholesalers demands, designing a wholesale system for an Wholesale system application needs to be careful review of various prototypes. A list of possible prototypes are provided below:
+To make sure the application fulfils wholesalers demands, designing a wholesale system for an Wholesale system application needs to be careful review of various prototypes. A list of possible prototypes are provided below:
 
 **1. Prototype for Login and Registration:**
 Make a prototype for the user registration and login screens that includes areas for the username, password, and other different types of authentication (like social media and email).
