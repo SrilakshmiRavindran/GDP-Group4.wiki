@@ -1,4 +1,5 @@
-## Wholesale System:
+## List of Proposed Prototypes for Wholesale System:
+
 To make sure the application fulfils wholesalers demands, designing a wholesale system for a Wholesale system application needs to be careful review of various prototypes. A list of possible prototypes is provided below:
 
 **1. Prototype for Login and Registration:**
