@@ -3,7 +3,7 @@
 When the information is found to be accurate, the system permits access.
 ***Output***: System access is granted to the user.
 
-**Product Catalog:**The user must view the products that are offered.
+**Product Catalog:** The user must view the products that are offered.
 ***Input:*** The user browses the product catalog.
 A list of products containing information (name, price, quantity, etc.) is displayed by the system.
 ***Output:*** The product catalog is accessible to users.
