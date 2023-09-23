@@ -9,3 +9,5 @@
 [List of Proposed Prototypes](https://github.com/srilakshmijonnala/GDP-Group4/wiki/List-of-Proposed-Prototypes)
 
 [Project Charter (Iteration 1)](https://github.com/srilakshmijonnala/GDP-Group4/wiki/Project-Charter)
+
+[Use Cases (Iteration 1)](https://github.com/srilakshmijonnala/GDP-Group4/wiki/Use-Cases(Iteration-1))
