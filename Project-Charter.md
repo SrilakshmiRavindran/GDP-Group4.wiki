@@ -9,8 +9,9 @@ The process for wholesale will be significantly improved by solving this issue f
 ## Required Functionality
 The Wholesale System (Android) will include the following essential functionalities:
 
-###Customer-Side Functionalities:
-1.** Login and Registration for Customer:**
+**Customer-Side Functionalities:**
+
+1.**Login and Registration for Customer:**
    - Customers can set up accounts and securely log in.
 
 2. **Password Reset for Customer:**
@@ -67,16 +68,16 @@ The Wholesale System (Android) will include the following essential functionalit
 2. **Inventory Management:**
    - Admins have the ability to edit existing stock items and add new ones to the inventory.
    - Stock information, including ID, name, and amount, is kept.
-3. **View Active Orders: **
+3. **View Active Orders:**
   -Administrators have access to and control over active orders.
 
-4. **Profit Calculation: **
+4. **Profit Calculation:**
   -Based on transaction data, administrators can determine monthly profits.
 
-5.** Customer Support: **
+5.**Customer Support:**
   -Using the chat feature, admins can offer customer support.
 
-6. **Admin Homepage: **
+6. **Admin Homepage:**
   -A dedicated homepage for administrators provides access to a number of administrative features.
 
 ### Functional requirements link:
