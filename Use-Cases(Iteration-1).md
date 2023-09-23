@@ -19,7 +19,7 @@ Customers' shopping carts are updated by the system.
 
 ***Output:*** The user's shopping cart is updated by the system.
 
-**Managing Cart Contents:**User needs to modify the contents of their shopping cart.
+**Managing Cart Contents:** User needs to modify the contents of their shopping cart.
 
 ***Input:*** User can update quantities, remove items, or clear the cart.
 System updates the shopping cart accordingly.
