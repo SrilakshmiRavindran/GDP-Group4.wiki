@@ -1,1 +1,1 @@
-[[/Downloads/Data Management.png]]
+![](C:\Users\s556397\OneDrive - nwmissouri.edu\Desktop)
