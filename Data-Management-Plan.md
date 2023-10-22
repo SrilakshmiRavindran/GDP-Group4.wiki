@@ -1,6 +1,6 @@
 **Data Summary:**
 
-1.Customer -*** username,email, phone, address, password
+1.Customer- *** username,email, phone, address, password
 ***Address HouseNo Street City State Pin Code
 Cart Product ID Product desc Number of items Price
 Payment Payment ID Order Id Payment Method Amount Paid Payment Status
