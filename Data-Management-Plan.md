@@ -1,2 +1,14 @@
-ER Model for Wholesale System
-![Data Management](https://github.com/srilakshmijonnala/GDP-Group4/assets/123102347/a2908e4e-86fb-43bc-9e3f-60a1f4613847)
+**Data Summary:**
+
+***Customer-***username email phone address password
+Address HouseNo Street City State Pin Code
+Cart Product ID Product desc Number of items Price
+Payment Payment ID Order Id Payment Method Amount Paid Payment Status
+Admin Username email password
+Inventory Inventory ID Inventory Name Supplier ID Maximum Stock Level Maximum Stock Level Stock Details
+Add Products Product ID Product Name Price Brand Name Product Quality
+Edit Products Product ID Product Name Price Brand Name Product Quality
+Orders Order Id Number of Orders Number of orders out for  delivery Number of items
+Order History Order ID Order Date Number of Items Total Prices
+
+[Data Management (5).pdf](https://github.com/srilakshmijonnala/GDP-Group4/files/13064626/Data.Management.5.pdf)
