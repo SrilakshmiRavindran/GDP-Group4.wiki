@@ -11,8 +11,8 @@
 ***Orders -*** Order Id Number of Orders Number of orders out for  delivery Number of items
 ***Order History -*** Order ID Order Date Number of Items Total Prices
 
-\one
-*two
+_one
+_two
 *three
 
 [Data Management (5).pdf](https://github.com/srilakshmijonnala/GDP-Group4/files/13064626/Data.Management.5.pdf)
