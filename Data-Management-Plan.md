@@ -11,5 +11,9 @@
 + ***Orders -*** Order Id, Number of Orders, Number of orders out for  delivery, Number of items
 + ***Order History -*** Order ID, Order Date, Number of Items, Total Prices
 
+ ***ER Diagram***
+
+![Data Management](https://github.com/srilakshmijonnala/GDP-Group4/assets/123008514/59fbf8a5-a899-4cf5-b57a-f87a4d6db4d7)
+
 
 [Data Management (5).pdf](https://github.com/srilakshmijonnala/GDP-Group4/files/13064626/Data.Management.5.pdf)
