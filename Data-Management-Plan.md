@@ -17,19 +17,19 @@
 
 ***Initial Data Security Plans:***
 
-Secure logins, define user access based on role (e.g., customer, admin).
-Encryption of data during storage and transfers.
-Ensure secure transactions and handle payments carefully.
-Ensure safe app-server interaction.
++ Secure logins, define user access based on role (e.g., customer, admin).
++ Encryption of data during storage and transfers.
++ Ensure secure transactions and handle payments carefully.
++ Ensure safe app-server interaction.
 
 ***Mapping of Functional Requirements to Data Storage:***
 
-Customer registration and login details will be stored in the Customer table.
-Address information will be stored in the Address table, linked with the Customer table.
-Cart data will be managed in the Cart table, associated with the Customer table.
-Payment records will be stored in the Payment table, linked to the Order ID.
-Admin credentials for secure access will be stored in the Admin table.
-Inventory and product details will be maintained in the Inventory and Product Management tables.
-Order specifics will be recorded in the Order table, while historical data will be stored in the Order History table, both tied to the Customer and Order table for tracking purposes.
++ Customer registration and login details will be stored in the Customer table.
++ Address information will be stored in the Address table, linked with the Customer table.
++ Cart data will be managed in the Cart table, associated with the Customer table.
++ Payment records will be stored in the Payment table, linked to the Order ID.
++ Admin credentials for secure access will be stored in the Admin table.
++ Inventory and product details will be maintained in the Inventory and Product Management tables.
++ Order specifics will be recorded in the Order table, while historical data will be stored in the Order History table, both tied to the Customer and Order table for tracking purposes.
 
 [Data Management (5).pdf](https://github.com/srilakshmijonnala/GDP-Group4/files/13064626/Data.Management.5.pdf)
