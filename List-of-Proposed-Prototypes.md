@@ -26,6 +26,5 @@
 
 **6.User Profile Prototype:**
 * Name and contact details are displayed as personal information.
-* History and status of orders.
 * Configuration settings for the account.
 * Password and information updates are both optional.
