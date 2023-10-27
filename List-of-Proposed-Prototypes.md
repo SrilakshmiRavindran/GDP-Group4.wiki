@@ -1,8 +1,8 @@
 ## List of Proposed Prototypes for Wholesale System:
 **1.Login Prototype:**
--Enter the password and username in these areas.
--The "Remember Me" feature.
--Use the "Forgot Password" link to reset your password.
+* Enter the password and username in these areas.
+* The "Remember Me" feature.
+* Use the "Forgot Password" link to reset your password.
 
 **2.Registration Prototype:**
 Personal information (name, email, etc.) fields on a form.
