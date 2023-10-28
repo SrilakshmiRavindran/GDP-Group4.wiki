@@ -37,3 +37,27 @@ Functional Requirements for Wholesale System Android Application
 22. Customers MAY be able to track order status.
 23. Personalized product recommendations MAY be provided.
 24. In-app notifications MAY be offered for order updates and promotions.
+
+**Payment Gateway Integration:**
+
+25.The system must integrate with one or more secure payment gateways.
+26.Integration must support major credit/debit cards and other relevant payment methods.
+
+**Checkout Process:**
+27.Customers must be able to add products to a shopping cart.
+28.The checkout process must include a secure and user-friendly interface.
+29.Multiple payment options (credit card, PayPal, etc.) must be supported.
+
+**Order Confirmation:**
+
+30.Upon successful payment, customers must receive a confirmation of their order.
+31.Order confirmation emails must be sent to customers with detailed information.
+
+**Admin**
+
+32.The admin interface must provide real-time updates on incoming orders.
+33.Inventory management must be seamless, allowing easy addition, removal, or modification of products.
+34.Payment confirmation and order processing must be a straightforward process for the admin.
+35.The admin must be able to track the status of shipments and update customers accordingly.
+36.Customer support tools must be integrated into the admin interface for quick issue resolution.
+
