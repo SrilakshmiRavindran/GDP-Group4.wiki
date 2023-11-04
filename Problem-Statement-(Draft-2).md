@@ -1,3 +1,4 @@
+**Problem Statement WholeSale System**
 Our wholesale system's current state indicates a number of inefficiencies that prevent our business processes from running smoothly. This problem statement focuses only on the current shortcomings as described by our client, offering a thorough overview of the difficulties that have been identified without offering any particular remedies.
 
 Our wholesale system's inventory management procedure is currently plagued by inefficiencies. Adding and updating product information quickly presents challenges for administrators. This laborious procedure affects the overall accuracy of available stock and delays the process of updating the product catalog. It also increases the possibility of errors.
