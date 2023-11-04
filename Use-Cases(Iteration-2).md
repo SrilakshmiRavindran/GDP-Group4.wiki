@@ -53,17 +53,16 @@ The system updates the client records.
 
 ***Output:*** The customer's funds are transferred from their account to the retailer's merchant account in the background by the payment gateway. Depending on the rules of the payment gateway, this settlement may need a few days.
 
-**Admin:** Admin views a list of current customer orders.As an admin, I want to add new products to the inventory and edit existing product information.
+**Admin:** Admin views a list of current customer orders. As an admin, They can add new products to the inventory and edit existing product information.
 
-***Input:*** The Admin people login  in to  the  system  they are  able  to  manage  all product  inventort and they can  handle  all  customer orders.
+***Input:*** The Admin people login  in to  the  system  they are  able  to  manage  all product  inventory and they can  handle  all  customer orders.
 
-***Output:*** The admin edit  and  addinfg  products  to  inventory. they  can  able to see  all  customer orders.
+***Output:*** The admin edit  and  adding  products  to  inventory. they  can  able to see  all  customer orders.
 
 
 **Profile and Address Update:** As a customer they can add or  update their profile  and  address updates.
 
-***Input:*** the  customers can update their  personal information in  system while delivering  their orders.
-
+***Input:*** The  customers can update their  personal information in  system while delivering  their orders.
 ***Output:*** As a customer they can  edit an existing address and profile in their account. Confirmation message of the successful update of the profile and address updates.
 
 
