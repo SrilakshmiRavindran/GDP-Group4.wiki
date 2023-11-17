@@ -16,4 +16,4 @@
 
 [Data Management Plan](https://github.com/srilakshmijonnala/GDP-Group4/wiki/Data-Management-Plan)
 
-[Data Management Plan (Iteration-2)(https://github.com/srilakshmijonnala/GDP-Group4/wiki/Data-Management-Plan-(Iteration-2))
+[Data Management Plan](Iteration-2)(https://github.com/srilakshmijonnala/GDP-Group4/wiki/Data-Management-Plan-(Iteration-2))
