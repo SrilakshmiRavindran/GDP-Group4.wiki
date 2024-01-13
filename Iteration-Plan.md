@@ -28,6 +28,6 @@ Designing a Complete UI Form: Create a form that is easy to use and intuitive to
 
 Handling Form Submission: Put event handlers in place to record user input, verify data entered, and start the submission process when the user wants to save the information.
 
-*Backend Communication:* Provide logic to securely store the data in the linked database by creating backend endpoints or services to receive the data that is submitted from the user interface.
+***Backend Communication:*** Provide logic to securely store the data in the linked database by creating backend endpoints or services to receive the data that is submitted from the user interface.
 
-Feedback and Confirmation: Provide users with visible feedback or confirmation messages on the user interface (UI) upon successful completion of the data submission process to improve the user experience.
+***Feedback and Confirmation:*** Provide users with visible feedback or confirmation messages on the user interface (UI) upon successful completion of the data submission process to improve the user experience.
