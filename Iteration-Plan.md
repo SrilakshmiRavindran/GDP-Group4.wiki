@@ -1,6 +1,7 @@
 Iteration Plan: Week 2
 
 **1.What tasks from the previous iteration plan did not get completed?  Why did they not get completed?**
+
 Our team successfully finished every job on the agenda during the previous iteration. This success is a result of our productive teamwork, excellent communication, and proactive problem-solving. By meeting deadlines and focusing on quality, we made sure that every assignment was completed to the best possible standards. This accomplishment not only shows the team's commitment, but it also lays a strong basis for improvements in the future.
 
 **2.Which tasks from the previous iteration plan will you move to this current plan?**
