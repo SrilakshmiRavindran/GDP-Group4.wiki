@@ -24,10 +24,10 @@ When every task was finished in the previous iteration, our team reached a miles
 
 Designing a Complete UI Form: Create a form that is easy to use and intuitive to navigate, with all the text fields required to collect pertinent data.
 
-Data Binding: Create a data binding connection between the backend and the UI components to enable smooth user input synchronization with the application logic behind it.
+*Data Binding:* Create a data binding connection between the backend and the UI components to enable smooth user input synchronization with the application logic behind it.
 
 Handling Form Submission: Put event handlers in place to record user input, verify data entered, and start the submission process when the user wants to save the information.
 
-Backend Communication: Provide logic to securely store the data in the linked database by creating backend endpoints or services to receive the data that is submitted from the user interface.
+*Backend Communication:* Provide logic to securely store the data in the linked database by creating backend endpoints or services to receive the data that is submitted from the user interface.
 
 Feedback and Confirmation: Provide users with visible feedback or confirmation messages on the user interface (UI) upon successful completion of the data submission process to improve the user experience.
