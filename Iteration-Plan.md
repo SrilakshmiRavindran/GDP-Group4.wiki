@@ -10,6 +10,16 @@ When every task was finished in the previous iteration, our team reached a miles
 
 **3.An assignment of tasks to each group member**
 
+| Student        | Task     | Verification |
+|--------------|-----------|------------|
+| Sireesha | Developing AddingProductCart    | Demonstrating Backend Functiionality     |
+| Srilakshmi    | Developing activity_add_product.xml  | Demonstrating DataBase related Functionality    |
+| Shilpa    | Managing Firebase Autentication & Storing products data | Demonstrating ui      |
+| Roshini    | Developing activity_add_product.xml  |Demonstrating ui rendering      |
+| Sarvani    | Managing Firebase Autentication & Storing  products  data | Demonstrating DataBase related Functionality     |
+
+
+
 **4.A concrete plan for demonstrating that every task has been completed.**
 
 Designing a Complete UI Form: Create a form that is easy to use and intuitive to navigate, with all the text fields required to collect pertinent data.
