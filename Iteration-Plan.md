@@ -12,10 +12,10 @@ When every task was finished in the previous iteration, our team reached a miles
 
 | Student        | Task     | Verification |
 |--------------|-----------|------------|
-| Sireesha | Developing AddingProductCart    | Demonstrating Backend Functiionality     |
-| Srilakshmi    | Developing activity_add_product.xml  |Demonstrating ui rendering   |
+| Sireesha | Developing source code AddingProductCart    | Demonstrating Backend Functiionality     |
+| Srilakshmi    | Developing Ui Component as activity_add_product.xml  |Demonstrating ui rendering   |
 | Shilpa    | Managing Firebase Autentication & Storing products data | Demonstrating DataBase related Functionality        |
-| Roshini    | Developing activity_add_product.xml  |Demonstrating ui rendering      |
+| Roshini    | Developing UI component as activity_add_product.xml  |Demonstrating ui rendering      |
 | Sarvani    | Managing Firebase Autentication & Storing  products  data | Demonstrating DataBase related Functionality     |
 
 
