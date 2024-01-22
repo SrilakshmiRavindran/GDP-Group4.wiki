@@ -24,6 +24,8 @@ When every task was finished in the previous iteration, our team reached a miles
  <img src="screenshots/1_ArtistsActivity.png" height="400" alt="Screenshot"/> <img src=“C:\Users\s556397\OneDrive - nwmissouri.edu\Desktop/capture.png" height="400" alt="Screenshot"/>
 
 ![demo](C:\Users\s556397\OneDrive - nwmissouri.edu\Desktop/capture.png)
+<img src="C:\Users\s556397\OneDrive - nwmissouri.edu\Desktop/capture.png" style=" width:100px ; height:100px " />
+
 
 
 
