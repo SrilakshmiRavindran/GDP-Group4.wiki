@@ -19,15 +19,8 @@ When every task was finished in the previous iteration, our team reached a miles
 | Sarvani    | Managing Firebase Autentication & Storing  products  data | Demonstrating DataBase related Functionality     |
 
 
-**Screenshots**
-
- <img src="screenshots/1_ArtistsActivity.png" height="400" alt="Screenshot"/> <img src=“C:\Users\s556397\OneDrive - nwmissouri.edu\Desktop/capture.png" height="400" alt="Screenshot"/>
-
-![demo](C:\Users\s556397\OneDrive - nwmissouri.edu\Desktop/capture.png)
-<img src="C:\Users\s556397\OneDrive - nwmissouri.edu\Desktop/capture.png" style=" width:100px ; height:100px " />
-
-<img title="screen  shot" alt="Alt text" src="C:\Users\s556397\OneDrive - nwmissouri.edu\Desktop\capture.png" style=" width:200px ; height:200px">
-![Alt text](C:\Users\s556397\OneDrive - nwmissouri.edu\Desktop\capture.png "a title")
+<img src=" alt="alt C:\Users\s556397\OneDrive - nwmissouri.edu\Desktop\Capture.PNG" text" title="image Title" />
+<img src="C:\Users\s556397\OneDrive - nwmissouri.edu\Desktop\Capture.PNG" alt="alt text" title="image Title" />
 
 
 
