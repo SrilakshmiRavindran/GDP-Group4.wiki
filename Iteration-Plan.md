@@ -27,6 +27,8 @@ When every task was finished in the previous iteration, our team reached a miles
 <img src="C:\Users\s556397\OneDrive - nwmissouri.edu\Desktop/capture.png" style=" width:100px ; height:100px " />
 
 <img title="screen  shot" alt="Alt text" src="C:\Users\s556397\OneDrive - nwmissouri.edu\Desktop\capture.png" style=" width:200px ; height:200px">
+![Alt text](C:\Users\s556397\OneDrive - nwmissouri.edu\Desktop\capture.png "a title")
+
 
 
 
