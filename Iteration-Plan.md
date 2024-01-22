@@ -19,6 +19,12 @@ When every task was finished in the previous iteration, our team reached a miles
 | Sarvani    | Managing Firebase Autentication & Storing  products  data | Demonstrating DataBase related Functionality     |
 
 
+**Screenshots**
+
+ <img src="screenshots/1_ArtistsActivity.png" height="400" alt="Screenshot"/> <img src=“C:\Users\s556397\OneDrive - nwmissouri.edu\Desktop/capture.png" height="400" alt="Screenshot"/>
+
+
+
 
 **4.A concrete plan for demonstrating that every task has been completed.**
 
