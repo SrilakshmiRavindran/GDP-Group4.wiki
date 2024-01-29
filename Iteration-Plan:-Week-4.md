@@ -12,6 +12,7 @@ Checkout Process
 **Why did they not get completed?**
 
 1.Due  to  time management
+
 2.Technological Challenges
 
 **2. Which tasks from the previous iteration plan will you move to this current plan?**
@@ -34,13 +35,19 @@ Order Management
 **4.A concrete plan for demonstrating that every task has been completed.**
 
 1.Verify that orders can be successfully created, edited, and tracked. Confirm accurate customer notifications for different order statuses.
+
 2.Test system responses to invalid inputs, such as incorrect order details or unauthorized access attempts.
+
 3.Validate seamless integration between order management components, including interactions with inventory systems and notification services.
+
 4.Ensure that existing functionalities remain unaffected after updates or changes to the order management system.
+
 5.Simulate scenarios where multiple users interact with the order management system simultaneously to ensure data consistency.
+
 6.Confirm that the system maintains accurate audit trails for all order-related activities, aiding in tracking changes and user actions.
+
 7.Verify that edited orders do not result in data inconsistencies and that all related records are updated accurately.
-8.
+
 
 
 
