@@ -9,7 +9,7 @@ Admin
 Payment Gateway Integration
 Checkout Process
 
-** Why did they not get completed?**
+**Why did they not get completed?**
 
 
 1.Due  to  time management
