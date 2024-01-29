@@ -11,7 +11,6 @@ Checkout Process
 
 **Why did they not get completed?**
 
-
 1.Due  to  time management
 2.Technological Challenges
 
