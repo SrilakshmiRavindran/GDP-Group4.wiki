@@ -44,6 +44,7 @@ Functional Requirements for Wholesale System Android Application
 26.Integration must support major credit/debit cards and other relevant payment methods.
 
 **Checkout Process:**
+
 27.Customers must be able to add products to a shopping cart.
 28.The checkout process must include a secure and user-friendly interface.
 29.Multiple payment options (credit card, PayPal, etc.) must be supported.
