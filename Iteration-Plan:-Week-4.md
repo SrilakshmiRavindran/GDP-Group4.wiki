@@ -17,7 +17,6 @@ Checkout Process
 
 3.Teams may face challenges finding comprehensive information, leading to slower progress.
 
-2.Team members gained insights and expertise by navigating the complexities associated with android technology.
 **2. Which tasks from the previous iteration plan will you move to this current plan?**
 
 Order Management
