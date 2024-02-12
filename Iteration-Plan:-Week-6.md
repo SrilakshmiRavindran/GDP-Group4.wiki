@@ -3,7 +3,9 @@ Iteration Plan: Week 5
 **1.What tasks from the previous iteration plan did not get completed?**
 
 Customer Experience
+
 Payment Gateway Integration
+
 Checkout Process
 
 **Why did they not get completed?**
@@ -37,6 +39,7 @@ Checkout Process
 2. Ensure checkout interface consistency across devices, addressing layout and display issues.
 
 3. Test interactions with external systems for accurate data exchange during checkout.
+
 4.Identify and rectify vulnerabilities to protect sensitive data during transactions.
 
 5. Assess system response times and resource usage under various loads for scalability.
