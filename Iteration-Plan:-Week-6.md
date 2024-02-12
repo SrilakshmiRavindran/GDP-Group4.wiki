@@ -40,11 +40,11 @@ Checkout Process
 
 3. Test interactions with external systems for accurate data exchange during checkout.
 
-4.Identify and rectify vulnerabilities to protect sensitive data during transactions.
+4. Identify and rectify vulnerabilities to protect sensitive data during transactions.
 
 5. Assess system response times and resource usage under various loads for scalability.
 
-6.Engage end-users to gather feedback on usability and satisfaction with the checkout process.
+6. Engage end-users to gather feedback on usability and satisfaction with the checkout process.
 
 
 
