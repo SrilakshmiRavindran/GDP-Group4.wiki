@@ -23,27 +23,25 @@ Customer Experience
 
 | Student        | Task     | Verification |
 |--------------|-----------|------------|
-| Sireesha |Implement a secure login system for wholesale customers while  checkout.  |Verify user credentials and permissions to access wholesale pricing and checkout functionalities.   |
-| Srilakshmi    |Integrate the wholesale product catalog into the checkout process.|Ensure that wholesale pricing, quantities, and product information are accurately reflected during checkout.  |
-| Shilpa    | Implement rules for custom pricing based on factors such as order volume, customer tier, or negotiated contracts while checout process.| Apply wholesale discounts, promotions, or coupon codes during the checkout process. |
-| Roshini    | Implement workflows for order approval, especially for large or high-value wholesale orders, ensuring orders are processed efficiently and accurately during checkout.|Verify that the system correctly identifies orders requiring approval and routes them to the appropriate approvers.  |
-| Sarvani    |Allow wholesale customers to provide custom order notes or comments during checkout for special instructions or requests.|Ensure that order notes are captured accurately and included in order confirmation emails and documents.  |
+| Sireesha |Design the architecture, user interface, and data model of the customer experience module.  |VConduct design reviews to validate that the design meets functional requirements, usability standards, and scalability needs.   |
+| Srilakshmi    |Develop the customer experience module according to the design specifications, utilizing appropriate programming languages, frameworks, and libraries.|Perform code reviews to assess code quality, adherence to coding standards, and proper implementation of features. Utilize static code analysis tools to identify potential issues and bugs.  |
+| Shilpa    | Integrate the customer experience module with existing systems, such as CRM platforms, databases, and communication channels.| Conduct integration testing to verify seamless data flow and interoperability between the customer experience module and other systems.  |
+| Roshini    |Develop intuitive and user-friendly interfaces for customer interaction, including web interfaces|Conduct usability testing with representative users to evaluate the effectiveness, efficiency, and satisfaction of the user interface.  |
+| Sarvani    |Implement features for collecting, storing, and analyzing customer data, including feedback, preferences, and interactions.|Validate data integrity, accuracy, and security measures through data validation checks, encryption techniques, and access control mechanisms. Perform data quality checks to identify inconsistencies or anomalies in the stored data. |
 
 
 
 **4.A concrete plan for demonstrating that every task has been completed.**
 
-1. Validate core checkout functionalities like adding items, applying discounts, and completing orders.
+1.Validate the functionality of customer feedback mechanisms by submitting test feedback through various channels 
+2.Ensure that feedback submissions are captured accurately and stored appropriately within the system.
+3. Gather feedback from users regarding their experience with the feedback mechanisms.
 
-2. Ensure checkout interface consistency across devices, addressing layout and display issues.
+4. Ensure that feedback loop closure mechanisms are functioning correctly and providing timely responses to customers.
 
-3. Test interactions with external systems for accurate data exchange during checkout.
+5.Evaluate the reporting and analytics functionality within the system to analyze customer feedback data effectively.
 
-4. Identify and rectify vulnerabilities to protect sensitive data during transactions.
-
-5. Assess system response times and resource usage under various loads for scalability.
-
-6. Engage end-users to gather feedback on usability and satisfaction with the checkout process.
+6. Confirm that the system provides comprehensive reporting capabilities, including dashboards, charts, and insights, to track feedback trends, sentiment analysis, and actionable insights derived from customer feedback.
 
 
 
