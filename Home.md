@@ -24,4 +24,6 @@
 
 [Iteration Plan: Week 6](https://github.com/srilakshmijonnala/GDP-Group4/wiki/Iteration-Plan:-Week-6)
 
+[Test Plan](https://github.com/srilakshmijonnala/GDP-Group4/wiki/Test-Plan)
+
 ****
