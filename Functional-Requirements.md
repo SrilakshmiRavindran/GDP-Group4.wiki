@@ -1,6 +1,7 @@
 Functional Requirements for Wholesale System Android Application
 
 **1.Customer Authentication:**
+
 1.1. The system MUST provide secure customer authentication.
 1.2. Customer credentials MUST be securely authenticated.
 1.3. Registered customers MUST be able to log in.
