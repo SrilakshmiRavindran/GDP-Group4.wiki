@@ -119,7 +119,6 @@ Certainly! Here are the test deliverables for each functional requirement:
 
 #### TestCase:
 
-please  click on  below  link to download template click on  view  raw  to  download it.
-
+To download  the  testcase.xls just  open  below  link  and  click  on view raw.
 
 https://github.com/srilakshmijonnala/GDP-Group4/blob/main/TestCaseTemplate.xls
