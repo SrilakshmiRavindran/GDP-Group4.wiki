@@ -114,5 +114,8 @@ Certainly! Here are the test deliverables for each functional requirement:
 | FR 9.1      | Real-time updates on incoming orders | Integration Testing | srilakshmi|Completed |
 | FR 9.2      | Seamless inventory management | Integration Testing | sarvani|Completed |
 | FR 9.3      | Track status of shipments and update customers | Integration Testing | roshini|Completed |
+
+
+
 ####TestCase:please  click on  below  link to download template click on  view  raw  to  download it.
 https://github.com/srilakshmijonnala/GDP-Group4/blob/main/TestCaseTemplate.xls
