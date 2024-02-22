@@ -28,16 +28,24 @@ Delete this paragraph after you have filled this table in
 
 | Feature description | List of functional requirements | 
 | ------------------- | ------------------------------- |
-| Login | FR 1.1, 1.2, 2.1, 3.2 |
+| Customer Authentication | FR 1.1, 1.2, 1.3, 1.4, 1.5 |
+| Product Catalog| FR 2.1,2.2,2.3,2.4,2.5,2.6,2.7 |
+| Order Management | FR 3.1,3.2,3.3 |
+| Additional Features | FR 5.1|
+| Checkout Process| FR 7.1,7.2|
+| Admin | FR 9.1,9.2,9.3 |
+| Additional Features | FR 5.1 |
+
+
 
 #### Not to be tested
+| Feature description | List of functional requirements | 
+| ------------------- | ------------------------------- |
+| Customer Experience | FR 4.1,4.2 |
+| Payment Gateway Integration| FR 6.1,6.2 |
 
-There should be very few (if anything) in this table.  
 
 
-| Feature description | List of functional requirements | Rationale |
-| ------------------- | ----------------------------- | --------- |
-| Payment Processing | FR 25 | Still working  on  this   |
 
 ### Approach
 
