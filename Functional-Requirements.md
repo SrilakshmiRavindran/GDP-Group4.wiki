@@ -30,17 +30,17 @@ Functional Requirements for Wholesale System Android Application
 
 **3.Order Management:**
 
-3.1 Customers MUST be able to place orders for selected products.
+3.1. Customers MUST be able to place orders for selected products.
 
-3.2 Confirmation prompts MUST be displayed before finalizing orders.
+3.2. Confirmation prompts MUST be displayed before finalizing orders.
 
-3.3 An order summary MUST be presented before submission.
+3.3. An order summary MUST be presented before submission.
 
 **4.Customer Experience:**
 
-4.1 The system SHOULD have customer-friendly navigation and menus.
+4.1. The system SHOULD have customer-friendly navigation and menus.
 
-4.2 Secure communication protocols SHOULD be used to protect customer data.
+4.2. Secure communication protocols SHOULD be used to protect customer data.
 
 **5.Additional Features:**
 
