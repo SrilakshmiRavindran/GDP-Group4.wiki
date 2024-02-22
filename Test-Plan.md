@@ -78,12 +78,12 @@ Certainly! Here are the test deliverables for each functional requirement:
 
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 | ----------- | --------------------- | --------- | ------------------ | --------- |
-| FR 2.1      | Customers can browse wholesale products | Integration Testing | |Completed |
+| FR 2.1      | Customers can browse wholesale products | Integration Testing |srilakshmi |Completed |
 | FR 2.2      | Display product information (name, price, description) | Integration Testing |Shilpa | Completed|
 | FR 2.3      | Search products by name or category | Integration Testing | Srilakshmi| Completed|
 | FR 2.4      | Filtering options to refine search results | Integration Testing |sarvani |Completed |
 | FR 2.5      | View detailed product information | Integration Testing | roshini| Completed|
-| FR 2.6      | Add products to shopping cart | Integration Testing | | shilpa|
+| FR 2.6      | Add products to shopping cart | Integration Testing | roshini| Completed|
 | FR 2.7      | Adjust quantity in the shopping cart | Integration Testing |sarvani | Completed|
 
 #### Order Management
