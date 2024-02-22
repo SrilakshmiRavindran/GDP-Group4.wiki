@@ -60,22 +60,58 @@ GitHub
 * Other kinds of testing
 
 ### Test Deliverables
+Certainly! Here are the test deliverables for each functional requirement:
 
-For this, you may group things by functional requirements or features; whichever is the most logical for you.
-You do not need to fill out who is responsible for each test at this time.  
-As you complete a test (either unit or not), include a link to the test file that 
+### Test Deliverables
 
-#### Login
-
-| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
-| ----------- | --------------------- | --------- | ------------------ | --------- |
-| FR 1.1      | System authenticates correct credentials | Unit | | |
-| FR 1.1      | System authenticates correct credentials | UI (selenium) | | |
-| FR 1.2      | System rejects incorrect password | Unit | | |
-| FR 1.2      | UI feedback when  | UI (selenium) | | |
-
-#### Another feature
+#### Customer Authentication
 
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 | ----------- | --------------------- | --------- | ------------------ | --------- |
-| | | | | |
+| FR 1.1      | System authenticates correct credentials | Unit Testing | | |
+| FR 1.2      | System rejects incorrect password | Unit Testing | | |
+| FR 1.3      | Registered customers can log in | Integration Testing | | |
+| FR 1.4      | User-friendly login interface | UI Testing | | |
+| FR 1.5      | Feedback during authentication | UI Testing | | |
+
+#### Product Catalog
+
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
+| ----------- | --------------------- | --------- | ------------------ | --------- |
+| FR 2.1      | Customers can browse wholesale products | Integration Testing | | |
+| FR 2.2      | Display product information (name, price, description) | Integration Testing | | |
+| FR 2.3      | Search products by name or category | Integration Testing | | |
+| FR 2.4      | Filtering options to refine search results | Integration Testing | | |
+| FR 2.5      | View detailed product information | Integration Testing | | |
+| FR 2.6      | Add products to shopping cart | Integration Testing | | |
+| FR 2.7      | Adjust quantity in the shopping cart | Integration Testing | | |
+
+#### Order Management
+
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
+| ----------- | --------------------- | --------- | ------------------ | --------- |
+| FR 3.1      | Customers can place orders | Integration Testing | | |
+| FR 3.2      | Confirmation prompts before finalizing orders | UI Testing | | |
+| FR 3.3      | Presentation of order summary | Integration Testing | | |
+
+#### Additional Features
+
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
+| ----------- | --------------------- | --------- | ------------------ | --------- |
+| FR 5.1      | Track order status | Integration Testing | | |
+
+#### Checkout Process
+
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
+| ----------- | --------------------- | --------- | ------------------ | --------- |
+| FR 7.1      | Add products to shopping cart | Integration Testing | | |
+| FR 7.2      | Secure and user-friendly checkout interface | UI Testing | | |
+
+#### Admin
+
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
+| ----------- | --------------------- | --------- | ------------------ | --------- |
+| FR 9.1      | Real-time updates on incoming orders | Integration Testing | | |
+| FR 9.2      | Seamless inventory management | Integration Testing | | |
+| FR 9.3      | Track status of shipments and update customers | Integration Testing | | |
+
