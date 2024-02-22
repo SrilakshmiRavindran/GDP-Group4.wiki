@@ -68,50 +68,50 @@ Certainly! Here are the test deliverables for each functional requirement:
 
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 | ----------- | --------------------- | --------- | ------------------ | --------- |
-| FR 1.1      | System authenticates correct credentials | Unit Testing | | |
-| FR 1.2      | System rejects incorrect password | Unit Testing | | |
-| FR 1.3      | Registered customers can log in | Integration Testing | | |
-| FR 1.4      | User-friendly login interface | UI Testing | | |
-| FR 1.5      | Feedback during authentication | UI Testing | | |
+| FR 1.1      | System authenticates correct credentials | Unit Testing |Sireesha | Completed|
+| FR 1.2      | System rejects incorrect password | Unit Testing |Sireesha |Completed |
+| FR 1.3      | Registered customers can log in | Integration Testing |Shilpa |Completed |
+| FR 1.4      | User-friendly login interface | UI Testing | Sarvani|Completed |
+| FR 1.5      | Feedback during authentication | UI Testing | Roshini| Completed|
 
 #### Product Catalog
 
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 | ----------- | --------------------- | --------- | ------------------ | --------- |
-| FR 2.1      | Customers can browse wholesale products | Integration Testing | | |
-| FR 2.2      | Display product information (name, price, description) | Integration Testing | | |
-| FR 2.3      | Search products by name or category | Integration Testing | | |
-| FR 2.4      | Filtering options to refine search results | Integration Testing | | |
-| FR 2.5      | View detailed product information | Integration Testing | | |
-| FR 2.6      | Add products to shopping cart | Integration Testing | | |
-| FR 2.7      | Adjust quantity in the shopping cart | Integration Testing | | |
+| FR 2.1      | Customers can browse wholesale products | Integration Testing | |Completed |
+| FR 2.2      | Display product information (name, price, description) | Integration Testing |Shilpa | Completed|
+| FR 2.3      | Search products by name or category | Integration Testing | Srilakshmi| Completed|
+| FR 2.4      | Filtering options to refine search results | Integration Testing |sarvani |Completed |
+| FR 2.5      | View detailed product information | Integration Testing | roshini| Completed|
+| FR 2.6      | Add products to shopping cart | Integration Testing | | shilpa|
+| FR 2.7      | Adjust quantity in the shopping cart | Integration Testing |sarvani | Completed|
 
 #### Order Management
 
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 | ----------- | --------------------- | --------- | ------------------ | --------- |
-| FR 3.1      | Customers can place orders | Integration Testing | | |
-| FR 3.2      | Confirmation prompts before finalizing orders | UI Testing | | |
-| FR 3.3      | Presentation of order summary | Integration Testing | | |
+| FR 3.1      | Customers can place orders | Integration Testing | srilakshmi|Completed |
+| FR 3.2      | Confirmation prompts before finalizing orders | UI Testing |sireesha |Completed |
+| FR 3.3      | Presentation of order summary | Integration Testing |sarvani |Completed |
 
 #### Additional Features
 
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 | ----------- | --------------------- | --------- | ------------------ | --------- |
-| FR 5.1      | Track order status | Integration Testing | | |
+| FR 5.1      | Track order status | Integration Testing | shilpa| Completed|
 
 #### Checkout Process
 
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 | ----------- | --------------------- | --------- | ------------------ | --------- |
-| FR 7.1      | Add products to shopping cart | Integration Testing | | |
-| FR 7.2      | Secure and user-friendly checkout interface | UI Testing | | |
+| FR 7.1      | Add products to shopping cart | Integration Testing |sarvani |Completed |
+| FR 7.2      | Secure and user-friendly checkout interface | UI Testing | srilakshmi|Completed |
 
 #### Admin
 
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 | ----------- | --------------------- | --------- | ------------------ | --------- |
-| FR 9.1      | Real-time updates on incoming orders | Integration Testing | | |
-| FR 9.2      | Seamless inventory management | Integration Testing | | |
-| FR 9.3      | Track status of shipments and update customers | Integration Testing | | |
+| FR 9.1      | Real-time updates on incoming orders | Integration Testing | srilakshmi|Completed |
+| FR 9.2      | Seamless inventory management | Integration Testing | sarvani|Completed |
+| FR 9.3      | Track status of shipments and update customers | Integration Testing | roshini|Completed |
 
