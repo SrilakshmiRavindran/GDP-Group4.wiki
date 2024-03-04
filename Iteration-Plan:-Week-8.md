@@ -3,7 +3,7 @@ Iteration Plan: Week 8
 **1.What tasks from the previous iteration plan did not get completed?**
 
 
-Payment Gateway Integration
+Payment Gateway Integration - cash payment
 
 
 **Why did they not get completed?**
