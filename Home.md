@@ -10,7 +10,7 @@
 
 [Test Plan](https://github.com/srilakshmijonnala/GDP-Group4/wiki/Test-Plan)
 
-[Developer Documentation] (https://github.com/srilakshmijonnala/GDP-Group4/wiki/Developer-Documentation)
+[Developer Documentation](https://github.com/srilakshmijonnala/GDP-Group4/wiki/Developer-Documentation)
 
 ****
 
