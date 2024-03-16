@@ -5,7 +5,9 @@ Firebase: Backend-as-a-Service (BaaS) platform provided by Google, utilized for 
 
 ***Directions to Set Up Development Environment:***
 ***Install Android Studio:***
+
 1.Download and install Android Studio from the official website: Android Studio Download.
+
 2.Follow the installation instructions provided for your operating system (Windows, macOS, Linux).
 
 ***Configure Firebase:***
