@@ -15,16 +15,20 @@ Firebase: Backend-as-a-Service (BaaS) platform provided by Google, utilized for 
 ***Here's a detailed explanation of how to add your Android app to Firebase:***
 
 ***Create a Firebase Project:***
+
 1.Go to the Firebase Console.
 2.Click on the "Add Project" button.
 3.Enter your desired project name and select your preferred Google Analytics account for this project (if applicable).
 4.Click on "Continue" and follow the on-screen instructions to set up your Firebase project.
+
 ***Add Android App to Firebase Project:***
+
 1.After creating your Firebase project, you'll be redirected to the project dashboard.
 2.Click on the "Android" icon to add an Android app to your Firebase project.
 3.You'll be prompted to register your app by providing the package name of your Android app (e.g., com.example.myapp).
 4.Optionally, you can also provide the app nickname for better identification (this is not necessary but can be helpful if you have multiple apps).
 5.Click on "Register App" to proceed.
+
 ***Download google-services.json File:***
 1.After registering your Android app, Firebase will prompt you to download the google-services.json configuration file.
 2.Click on the "Download google-services.json" button.
