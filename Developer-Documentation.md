@@ -1,6 +1,8 @@
 
 ***Tools/Services Used:***
-***Android Studio:*** Integrated Development Environment (IDE) for Android app development.
+***Android Studio:*** 
+
+Integrated Development Environment (IDE) for Android app development.
 Firebase: Backend-as-a-Service (BaaS) platform provided by Google, utilized for real-time database, authentication, cloud messaging, and hosting.
 
 ***Directions to Set Up Development Environment:***
