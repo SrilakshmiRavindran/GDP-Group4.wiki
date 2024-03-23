@@ -18,6 +18,7 @@ In our meeting, we'll assess progress towards completing the entire project with
 **Specific questions asked (and who asked them)**
 
 1)Identification of any missed aspects or issues during the mid-presentation.
+
 2)Timeline for completing testing and implementing necessary changes.
 
 **Specific answers given (and who gave them)**
