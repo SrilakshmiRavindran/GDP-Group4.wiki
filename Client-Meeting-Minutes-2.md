@@ -17,15 +17,15 @@ In our meeting, we'll assess progress towards completing the entire project with
 
 **Specific questions asked (and who asked them)**
 
-1)Identification of any missed aspects or issues during the mid-presentation.
+1)Identification of any missed aspects or issues during the mid-presentation.(professor)
 
-2)Timeline for completing testing and implementing necessary changes.
+2)Timeline for completing testing and implementing necessary changes.(professor)
 
 **Specific answers given (and who gave them)**
 
-1)Despite the extended duration of our presentation, we embraced the opportunity to delve deeper into our topic, providing a more comprehensive understanding for our audience. Despite presenting for a second time, we maintained enthusiasm and engagement, showcasing our dedication to delivering valuable insights. This experience allowed us to refine our delivery and address any remaining questions, ensuring clarity and effectiveness in communication. Moving forward, we will use this positive experience to enhance our future presentations, emphasizing concise delivery while preserving the richness of our content.
+1)Despite the extended duration of our presentation, we embraced the opportunity to delve deeper into our topic, providing a more comprehensive understanding for our audience. Despite presenting for a second time, we maintained enthusiasm and engagement, showcasing our dedication to delivering valuable insights. This experience allowed us to refine our delivery and address any remaining questions, ensuring clarity and effectiveness in communication. Moving forward, we will use this positive experience to enhance our future presentations, emphasizing concise delivery while preserving the richness of our content.(entire team)
 
-2)We aim to complete testing within the next two weeks, allowing ample time for thorough analysis and feedback collection. Following testing, implementation of necessary changes will commence immediately, with a targeted completion date of one week thereafter. Regular progress updates will be provided to ensure transparency and alignment with project goals. Any unexpected delays will be promptly communicated and addressed to maintain the project timeline.
+2)We aim to complete testing within the next two weeks, allowing ample time for thorough analysis and feedback collection. Following testing, implementation of necessary changes will commence immediately, with a targeted completion date of one week thereafter. Regular progress updates will be provided to ensure transparency and alignment with project goals. Any unexpected delays will be promptly communicated and addressed to maintain the project timeline.(entire team)
 
 **Action items: what have you decided you will show the client in your next meeting**
 
