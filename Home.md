@@ -12,7 +12,7 @@
 
 [Developer Documentation](https://github.com/srilakshmijonnala/GDP-Group4/wiki/Developer-Documentation)
 
-[Client Meeting Minutes](https://github.com/srilakshmijonnala/GDP-Group4/wiki/Client-Meeting-Minutes-2)
+[Client Meeting Minutes 2](https://github.com/srilakshmijonnala/GDP-Group4/wiki/Client-Meeting-Minutes-2)
 
 ****
 
