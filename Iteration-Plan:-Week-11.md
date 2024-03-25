@@ -42,10 +42,15 @@ Automation Test Cases
 **4.A concrete plan for demonstrating that every task has been completed.**
 
 1.Verify that a registered user can log in successfully with valid credentials.
+
 2.Verify that all products are accurately displayed in the catalog.
+
 3.Ensure that users can view their order history and access detailed order information.
+
 4.Ensure that common actions such as adding items to the cart or wishlist are smooth and responsive.
+
 5.Verify that the checkout process is secure and encrypts sensitive information.
+
 6.Verify that additional features work as intended and provide value to users.
 
 
