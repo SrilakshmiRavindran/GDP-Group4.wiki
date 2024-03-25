@@ -15,7 +15,17 @@ Automation Test Case Specification Document
 
 **2. Which tasks from the previous iteration plan will you move to this current plan?**
 
-Automation Test Case Specification Document
+Automation Test Cases
+
+1.Customer Authentication
+
+2.Product Catalog
+
+3.Order Management
+
+4.Customer Experience
+
+5.Additional Features
 
 **3. An assignment of tasks to each group member.**
 
