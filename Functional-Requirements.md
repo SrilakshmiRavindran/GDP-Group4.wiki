@@ -12,7 +12,7 @@ Functional Requirements for Wholesale System Android Application
 
 1.5. Customer MUST receive feedback during authentication.
 
-**2.Product Catalog:**
+**FR2.Product Catalog:**
 
 2.1. The system MUST allow customers to browse wholesale products.
 
@@ -28,7 +28,7 @@ Functional Requirements for Wholesale System Android Application
 
 2.7. Customers MUST be able to adjust the quantity in the shopping cart.
 
-**3.Order Management:**
+**FR3.Order Management:**
 
 3.1. Customers MUST be able to place orders for selected products.
 
@@ -36,33 +36,33 @@ Functional Requirements for Wholesale System Android Application
 
 3.3. An order summary MUST be presented before submission.
 
-**4.Customer Experience:**
+**FR4.Customer Experience:**
 
 4.1. The system SHOULD have customer-friendly navigation and menus.
 
 4.2. Secure communication protocols SHOULD be used to protect customer data.
 
-**5.Additional Features:**
+**FR5.Additional Features:**
 
 5.1 Customers MAY be able to track order status.
 
-**6.Payment Gateway Integration:**
+**FR6.Payment Gateway Integration:**
 
 6.1.The system must integrate with one or more secure payment gateways.
 
 6.2.Integration must support major credit/debit cards and other relevant payment methods.
 
-**7.Checkout Process:**
+**FR7.Checkout Process:**
 
 7.1.Customers must be able to add products to a shopping cart.
 
 7.2.The checkout process must include a secure and user-friendly interface.
 
-**8.Order Confirmation:**
+**FR8.Order Confirmation:**
 
 8.1Upon successful payment, customers must receive a confirmation of their order.
 
-**9.Admin**
+**FR9.Admin**
 
 9.1.The admin interface must provide real-time updates on incoming orders.
 
