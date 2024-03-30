@@ -14,6 +14,8 @@
 
 [Client Meeting Minutes 2](https://github.com/srilakshmijonnala/GDP-Group4/wiki/Client-Meeting-Minutes-2)
 
+[Burndown Checklist](https://github.com/srilakshmijonnala/GDP-Group4/wiki/Burndown-Checklist)
+
 ****
 
 [Iteration Plan :Week 2](https://github.com/srilakshmijonnala/GDP-Group4/wiki/Iteration-Plan)
