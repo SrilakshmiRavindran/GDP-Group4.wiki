@@ -36,7 +36,7 @@
 
 [Iteration Plan: Week 11](https://github.com/srilakshmijonnala/GDP-Group4/wiki/Iteration-Plan:-Week-11)
 
-[Iteration Plan: Week 11](https://github.com/srilakshmijonnala/GDP-Group4/wiki/Iteration-Plan:-Week-12)
+[Iteration Plan: Week 12](https://github.com/srilakshmijonnala/GDP-Group4/wiki/Iteration-Plan:-Week-12)
 
 
 
