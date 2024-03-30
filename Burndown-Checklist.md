@@ -30,7 +30,11 @@ FR6
 
 FR10
 
-** **link to the source files****
+**Testing Strategies**
+
+Manual testing covered all validation and functionality aspects, ensuring thorough verification. JUnit test cases were utilized for automation, enhancing testing efficiency. Both manual and automated testing methods were employed to ensure comprehensive test coverage.
+
+**Link to the source files**
 
 https://github.com/srilakshmijonnala/GDP-Group4/tree/main/helper
 
