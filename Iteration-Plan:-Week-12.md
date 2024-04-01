@@ -1,4 +1,3 @@
-Iteration Plan: Week 12
 
 **1.What tasks from the previous iteration plan did not get completed?**
 
