@@ -70,3 +70,7 @@ Functional Requirements for Wholesale System Android Application
 
 9.3.The admin must be able to track the status of shipments and update customers accordingly.
 
+**FR10.Profit Management**
+
+10.1. Calculate profits for each product within the selected date range.
+
