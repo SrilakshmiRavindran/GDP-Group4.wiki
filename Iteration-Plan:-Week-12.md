@@ -50,10 +50,15 @@ Fix any problems they find and make improvements if needed.|
 **4.A concrete plan for demonstrating that every task has been completed.**
 
 1.Users log in to the application using their credentials and navigate to the profit management section.
+
 2.They view an overview of their profits, including total revenue, expenses, and net profit.
+
 3.Users access detailed reports to analyze profits over specific time periods or by product categories.
+
 4.The application updates profit data in real-time as new sales and expenses occur, providing dynamic adjustments.
+
 5.Users can track their expenses within the application, ensuring accurate profit calculations.
+
 6.Profit management features allow users to make informed decisions and optimize their business performance effectively.
 
 
