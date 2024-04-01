@@ -29,8 +29,7 @@ Profit management
 
 | Student        | Task     | Verification |
 |--------------|-----------|------------|
-| Sireesha |Create a system to calculate profits based on sales and expenses.
-Set up a way to fetch profit data from the server.|Test if the app calculates profits accurately.Check different scenarios to be sure it works well.|
+| Sireesha |Create a system to calculate profits based on sales and expenses.Set up a way to fetch profit data from the server. | Test if the app calculates profits accurately.Check different scenarios to be sure it works well. |
 | Srilakshmi    |Organize data about products, sales, and expenses.
 Make sure everything is connected correctly for profit calculation.|Test if the app can fetch profit data from the server.
 Make sure it works smoothly without any errors.|
