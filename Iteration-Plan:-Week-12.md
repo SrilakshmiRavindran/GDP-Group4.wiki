@@ -32,14 +32,9 @@ Profit management
 | Sireesha |Create a system to calculate profits based on sales and expenses.Set up a way to fetch profit data from the server. | Test if the app calculates profits accurately.Check different scenarios to be sure it works well. |
 | Srilakshmi    | Organize data about products, sales, and expenses.Make sure everything is connected correctly for profit calculation.  | Test if the app can fetch profit data from the server.
 Make sure it works smoothly without any errors. |
-| Shilpa    | Design screens where users can select dates and see profits.
-Make sure it's easy for users to understand and use. | Test if the screens look good and are easy to use.
-Make sure users can understand and interact with them easily. |
-| Roshini    | Connect the app to the server to get profit data.
-Make sure the app talks to the server properly. |  Test the whole process from selecting dates to seeing profits.
-Make sure it works smoothly from start to finish. |
-| Sarvani    |Show profit data nicely in the app.
-Allow users to filter and sort data for better analysis. | Get feedback from users about the app.
+| Shilpa    | Design screens where users can select dates and see profits.Make sure it's easy for users to understand and use. | Test if the screens look good and are easy to use.Make sure users can understand and interact with them easily. |
+| Roshini    | Connect the app to the server to get profit data.Make sure the app talks to the server properly. |  Test the whole process from selecting dates to seeing profits.Make sure it works smoothly from start to finish. |
+| Sarvani    | Show profit data nicely in the app.Allow users to filter and sort data for better analysis. | Get feedback from users about the app.
 Fix any problems they find and make improvements if needed.|
 
 
