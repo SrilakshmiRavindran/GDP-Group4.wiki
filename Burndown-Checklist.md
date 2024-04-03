@@ -1,34 +1,36 @@
 **Completed(Completely tested and working)**
 
-FR1
+Customer Authentication
 
-FR2
+Product Catalog
 
-FR3
+Order Management
 
-FR4
+Customer Experience
 
-FR5
+Additional Features
 
-FR7
+Checkout Process
 
-FR8
+Order Confirmation
 
-FR9
+Admin
 
 **Completed(Has tests but needs more tests or fixes)**
 
-FR6
+Payment Gateway Integration
 
-FR10
+Profit Management
 
 **Completed(Untested)**
 
-FR6
+Payment Gateway Integration
+
 
 **Uncompleted**
 
-FR10
+Profit Management
+
 
 **Testing Strategies**
 
