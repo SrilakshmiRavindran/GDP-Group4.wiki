@@ -50,7 +50,7 @@ Deploying our code to production involves several steps and requirements to ensu
 
 * Steps to Deploy Your Code to Production:
 
-**1.	Build APK:**
+   **1.	Build APK:**
 
 	Generating a signed APK involves creating a distributable package of the Android application that is signed with a cryptographic key. This ensures that the APK is authentic and can be installed on users' devices.
 	To configure signing keys, developers need to generate a keystore file containing the private key used for signing the APK. This keystore file should be securely stored and protected with a strong password.
