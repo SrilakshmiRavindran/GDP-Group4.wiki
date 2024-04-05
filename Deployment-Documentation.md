@@ -1,34 +1,40 @@
-### **Deployment Documentation**
+## **Deployment Documentation**
 
 Deploying our code to production involves several steps and requirements to ensure a smooth transition from development to a live environment. Here's a breakdown of the requirements and steps:
 
-## **Requirements for Deploying Code:**
+### **Requirements for Deploying Code:**
 
-**1. Setting up a Firebase Account and Project:**
+### **1. Setting up a Firebase Account and Project:**
 
 * Developers need to sign up for a Firebase account if they haven't already and create a new project from the Firebase Console.
 
 * They should configure the project settings according to the requirements of the wholesale system, including enabling necessary Firebase services such as Firebase Authentication, Firebase Realtime Database, and Firebase Cloud Messaging.
 
-2.	Configuring the Android Development Environment:
+### **2.Configuring the Android Development Environment:**
 
-	Install Android Studio, the official integrated development environment (IDE) for Android app development.
-	Ensure that the Android SDK (Software Development Kit) is installed and updated to the latest version.
-	Set up the Android Virtual Device (AVD) manager for testing apps on virtual devices.
+* Install Android Studio, the official integrated development environment (IDE) for Android app development.
 
-3.	Integrating the Firebase SDK into the Android Project:
+* Ensure that the Android SDK (Software Development Kit) is installed and updated to the latest version.
 
-	Add the Firebase SDK dependencies to the project's build.gradle files.
-	Download the google-services.json configuration file from the Firebase Console and add it to the app module directory of the Android project.
-	Initialize Firebase services in the app by calling FirebaseApp.initializeApp() in the Application class or the main activity's onCreate() method.
+* Set up the Android Virtual Device (AVD) manager for testing apps on virtual devices.
 
-4.	Ensuring Codebase Stability and Testing:
+### **3.Integrating the Firebase SDK into the Android Project:**
 
-	Conduct thorough testing of the app's functionality, including unit tests, integration tests, and user interface (UI) tests.
-	Debug any issues and optimize the codebase for performance to ensure smooth operation on various Android devices.
-	Perform security testing to identify and address potential vulnerabilities such as insecure data storage or inadequate authentication mechanisms.
+* Add the Firebase SDK dependencies to the project's build.gradle files.
 
-5.	Network Configuration:
+* Download the google-services.json configuration file from the Firebase Console and add it to the app module directory of the Android project.
+
+* Initialize Firebase services in the app by calling FirebaseApp.initializeApp() in the Application class or the main activity's onCreate() method.
+
+### **4.Ensuring Codebase Stability and Testing:**
+
+* Conduct thorough testing of the app's functionality, including unit tests, integration tests, and user interface (UI) tests.
+
+* Debug any issues and optimize the codebase for performance to ensure smooth operation on various Android devices.
+
+* Perform security testing to identify and address potential vulnerabilities such as insecure data storage or inadequate authentication mechanisms.
+
+### **5.Network Configuration:**
 
 	Configure Firebase Security Rules to control access to Firebase resources, including read and write permissions for the Realtime Database and Cloud Storage.
 	Implement network permissions within the Android app's manifest file to ensure secure communication with Firebase services, such as internet and network state permissions.
