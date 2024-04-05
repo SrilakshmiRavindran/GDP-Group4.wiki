@@ -49,6 +49,7 @@ Deploying our code to production involves several steps and requirements to ensu
 * Implement strategies for optimizing database performance and managing user load, such as data sharing or caching mechanisms.
 
 * Steps to Deploy Your Code to Production:
+
 **1.	Build APK:**
 
 	Generating a signed APK involves creating a distributable package of the Android application that is signed with a cryptographic key. This ensures that the APK is authentic and can be installed on users' devices.
