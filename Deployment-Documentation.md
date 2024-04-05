@@ -36,16 +36,20 @@ Deploying our code to production involves several steps and requirements to ensu
 
 ### **5.Network Configuration:**
 
-	Configure Firebase Security Rules to control access to Firebase resources, including read and write permissions for the Realtime Database and Cloud Storage.
-	Implement network permissions within the Android app's manifest file to ensure secure communication with Firebase services, such as internet and network state permissions.
+* Configure Firebase Security Rules to control access to Firebase resources, including read and write permissions for the Realtime Database and Cloud Storage.
 
-6.	Scalability Considerations:
+* Implement network permissions within the Android app's manifest file to ensure secure communication with Firebase services, such as internet and network state permissions.
 
-	Analyze the scalability requirements of the wholesale system, considering factors such as potential user growth and increased data volume.
-	Choose appropriate Firebase pricing plans that align with the scalability needs of the project.
-	Implement strategies for optimizing database performance and managing user load, such as data sharing or caching mechanisms.
-Steps to Deploy Your Code to Production:
-1.	Build APK:
+### **6.Scalability Considerations:**
+
+* Analyze the scalability requirements of the wholesale system, considering factors such as potential user growth and increased data volume.
+
+* Choose appropriate Firebase pricing plans that align with the scalability needs of the project.
+
+* Implement strategies for optimizing database performance and managing user load, such as data sharing or caching mechanisms.
+
+* Steps to Deploy Your Code to Production:
+**1.	Build APK:**
 
 	Generating a signed APK involves creating a distributable package of the Android application that is signed with a cryptographic key. This ensures that the APK is authentic and can be installed on users' devices.
 	To configure signing keys, developers need to generate a keystore file containing the private key used for signing the APK. This keystore file should be securely stored and protected with a strong password.
