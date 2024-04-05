@@ -60,33 +60,44 @@ Deploying our code to production involves several steps and requirements to ensu
 
 
 
-2.	Firebase Project Setup:
+   **2.	Firebase Project Setup:**
 
-	Configuring the Firebase project for production involves ensuring that all necessary Firebase services are enabled and configured correctly.
-	Authentication methods need to be set up to securely authenticate users, including options such as email/password authentication, social media authentication (e.g., Google Sign-In), and custom authentication methods.
-	Database rules should be defined to control access to Firebase Realtime Database or Firestore. This ensures that only authorized users can read or modify data according to specified rules.
-	Storage and hosting configurations need to be adjusted for production use, including setting up security rules for Cloud Storage and configuring custom domains for Firebase Hosting if applicable.
+     * Configuring the Firebase project for production involves ensuring that all necessary Firebase services are enabled and configured correctly.
 
-3.	Testing in Staging Environment:
+     * Authentication methods need to be set up to securely authenticate users, including options such as email/password authentication, social media authentication (e.g., Google Sign-In), and custom authentication methods.
 
-	Deploying the application to a staging environment allows developers to conduct comprehensive testing before deploying to the production environment.
-	Firebase offers testing capabilities such as Firebase Test Lab, which allows automated testing on real and virtual devices to identify bugs, performance issues, and compatibility issues.
-	Testing in a staging environment helps ensure that the application functions as expected and that any issues are addressed before reaching end users in the production environment.
+     * Database rules should be defined to control access to Firebase Realtime Database or Firestore. This ensures that only authorized users can read or modify data according to specified rules.
 
-4.	Deployment to Production:
+     * Storage and hosting configurations need to be adjusted for production use, including setting up security rules for Cloud Storage and configuring custom domains for Firebase Hosting if applicable.
 
-	Once testing in the staging environment is successful, developers can deploy the application to the production environment.
-	For distributing Android applications, developers can upload the signed APK to the Google Play Store or distribute it through other channels such as enterprise distribution or third-party app stores.
-	When deploying to Firebase, developers need to ensure that the correct configuration files (google-services.json) and settings are applied for the production environment to enable seamless integration with Firebase services.
+   **3.	Testing in Staging Environment:**
 
-5.	Monitoring and Maintenance:
+     * Deploying the application to a staging environment allows developers to conduct comprehensive testing before deploying to the production environment.
 
-	Continuous monitoring of the application in the production environment is crucial for identifying and addressing any issues that may arise.
-	Monitoring tools such as Firebase Performance Monitoring and Firebase Crashlytics can help track performance metrics, detect crashes, and monitor user engagement.
-	Regular maintenance involves updating the codebase and Firebase configurations to address security vulnerabilities, optimize performance, and add new features or enhancements.
+     * Firebase offers testing capabilities such as Firebase Test Lab, which allows automated testing on real and virtual devices to identify bugs, performance issues, and compatibility issues.
 
-6.	Backup and Disaster Recovery:
+     * Testing in a staging environment helps ensure that the application functions as expected and that any issues are addressed before reaching end users in the production environment.
 
-	Implementing backup and disaster recovery mechanisms for the Firebase database helps prevent data loss and ensure business continuity in case of unforeseen events such as server failures or data breaches.
-	Backup strategies may include regular automated backups of the database, redundant data storage across multiple geographic locations, and periodic testing of disaster recovery plans to ensure they are effective in restoring data in case of emergencies.
-By carefully executing each of these tasks, developers can ensure a smooth deployment process and maintain the stability and reliability of the wholesale system using Android and Firebase in a production environment.
+   **4.	Deployment to Production:**
+
+    * Once testing in the staging environment is successful, developers can deploy the application to the production environment.
+
+    * For distributing Android applications, developers can upload the signed APK to the Google Play Store or distribute it through other channels such as enterprise distribution or third-party app stores.
+
+    * When deploying to Firebase, developers need to ensure that the correct configuration files (google-services.json) and settings are applied for the production environment to enable seamless integration with Firebase services.
+
+   **5.	Monitoring and Maintenance:**
+
+    * Continuous monitoring of the application in the production environment is crucial for identifying and addressing any issues that may arise.
+
+    * Monitoring tools such as Firebase Performance Monitoring and Firebase Crashlytics can help track performance metrics, detect crashes, and monitor user engagement.
+
+    * Regular maintenance involves updating the codebase and Firebase configurations to address security vulnerabilities, optimize performance, and add new features or enhancements.
+
+   **6.	Backup and Disaster Recovery:**
+
+     * Implementing backup and disaster recovery mechanisms for the Firebase database helps prevent data loss and ensure business continuity in case of unforeseen events such as server failures or data breaches.
+
+    * Backup strategies may include regular automated backups of the database, redundant data storage across multiple geographic locations, and periodic testing of disaster recovery plans to ensure they are effective in restoring data in case of emergencies.
+
+    * By carefully executing each of these tasks, developers can ensure a smooth deployment process and maintain the stability and reliability of the wholesale system using Android and Firebase in a production environment.
