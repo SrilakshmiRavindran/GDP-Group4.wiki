@@ -2,7 +2,7 @@
 
 Deploying our code to production involves several steps and requirements to ensure a smooth transition from development to a live environment. Here's a breakdown of the requirements and steps:
 
-**Requirements for Deploying Code:**
+## **Requirements for Deploying Code:**
 
 **1. Setting up a Firebase Account and Project:**
 
