@@ -1,10 +1,11 @@
-Deployment Documentation
-Deploying our code to production involves several steps and requirements to ensure a smooth transition from development to a live environment. Here's a breakdown of the requirements and steps:
-Requirements for Deploying Code:
-1.	Setting up a Firebase Account and Project:
+**Deployment Documentation**
 
-	Developers need to sign up for a Firebase account if they haven't already and create a new project from the Firebase Console.
-	They should configure the project settings according to the requirements of the wholesale system, including enabling necessary Firebase services such as Firebase Authentication, Firebase Realtime Database, and Firebase Cloud Messaging.
+Deploying our code to production involves several steps and requirements to ensure a smooth transition from development to a live environment. Here's a breakdown of the requirements and steps:
+**Requirements for Deploying Code:**
+**1. Setting up a Firebase Account and Project:**
+
+    * Developers need to sign up for a Firebase account if they haven't already and create a new project from the Firebase Console.
+    * They should configure the project settings according to the requirements of the wholesale system, including enabling necessary Firebase services such as Firebase Authentication, Firebase Realtime Database, and Firebase Cloud Messaging.
 
 2.	Configuring the Android Development Environment:
 
