@@ -14,7 +14,7 @@
 
 2.Verify login with uppercase and lowercase combinations of username and password.
 
-Error Cases:
+**Error Cases:**
 
 1. Attempt login with invalid username.
 
