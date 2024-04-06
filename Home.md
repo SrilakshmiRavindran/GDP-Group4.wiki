@@ -18,6 +18,8 @@
 
 [Deployment Documentation](https://github.com/srilakshmijonnala/GDP-Group4/wiki/Deployment-Documentation)
 
+[Improved Test Plan](https://github.com/srilakshmijonnala/GDP-Group4/wiki/Improved-Test-Plan)
+
 ****
 
 [Iteration Plan :Week 2](https://github.com/srilakshmijonnala/GDP-Group4/wiki/Iteration-Plan)
