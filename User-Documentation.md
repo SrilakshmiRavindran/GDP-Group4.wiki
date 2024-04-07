@@ -1,6 +1,7 @@
 ## User Documentation
 
-Application Logo
+**Application Logo:**
+
 As the User opens the Application the below screen is visible to the User
 ![WhatsApp Image 2024-04-05 at 9 26 19 AM](https://github.com/srilakshmijonnala/GDP-Group4/assets/123008514/7d621a73-13b1-4c00-94c7-b365e03d1873)
 
