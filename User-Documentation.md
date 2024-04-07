@@ -5,13 +5,31 @@
 As the User opens the Application the below screen is visible to the User
 ![WhatsApp Image 2024-04-05 at 9 26 19 AM](https://github.com/srilakshmijonnala/GDP-Group4/assets/123008514/7d621a73-13b1-4c00-94c7-b365e03d1873)
 
+**Login Page:**
 
+* When the User tries to get into the Application, the below Login Screen is visible to the User by using which the User needs to Login to the App.
+* In the Login Page User can see the slot for the Email into which User needs to type in the Email they use for the Login and Password slot into which the User needs to type in the Password.
+* There is  a Login Button by which the user needs to click after they enter the credentials.
+* There is also a Forgot Password Button in the page which User can use to Retrieve his account if He/She Forgets the Password.
+* Additionally there is a Sign up button for the new users to create an account.
 
 ![WhatsApp Image 2024-04-05 at 9 26 19 AM (1)](https://github.com/srilakshmijonnala/GDP-Group4/assets/123008514/96d006e7-6e5b-4d59-a46c-fe7077fe76cf)
 
+**Forgot Password Page:**
+
+If any user Forgets the password they're redirected to this page to retrieve their account.
+In this page the user sees a textbox to enter their Email into and a Reset Password Button to reset their Password to new one, and a Cancel Button which can be used if not willing to change the Password.
+
 ![WhatsApp Image 2024-04-05 at 9 26 19 AM (2)](https://github.com/srilakshmijonnala/GDP-Group4/assets/123008514/c61bcb28-abff-4ff7-8f27-0db551c466a2)
 
+**Register Page:**
+
+If the User is a new User they need to fill out the visible slots on the Register page which are Username which the user can choose of their Choice, Email slot into which the User needs to fill in the Email, Phone Slot into which the user needs to fill in their Phone Number, Address into which the User needs to fill in their Billing Address, Password Slot into which the User needs to type in the Password of their choice, and Confirm Password Slot into which the user needs to retype the previously typed password and additionally there is a Register button which the user needs to click to register after filling out all the information above.
+At the bottom of the page there is a Sign in button for the users who've been directed to the Register page by a Human error.
+
 ![WhatsApp Image 2024-04-05 at 9 26 19 AM (3)](https://github.com/srilakshmijonnala/GDP-Group4/assets/123008514/1f7122e9-7445-4c46-afd1-0fbf5d1ae5b9)
+
+
 
 ![WhatsApp Image 2024-04-05 at 9 26 20 AM](https://github.com/srilakshmijonnala/GDP-Group4/assets/123008514/0da634d4-2de5-49d0-8b3e-cfca89bffc93)
 
