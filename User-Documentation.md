@@ -51,3 +51,65 @@
 ![WhatsApp Image 2024-04-05 at 9 26 23 AM (5)](https://github.com/srilakshmijonnala/GDP-Group4/assets/123008514/f0f240d3-5838-4981-b808-ae5ba6bb9ef9)
 
 
+### **Admin login**
+Login to admin profile with admin details:
+Username:admin
+Password:admin
+
+### **Dashboard**
+After Login User will get Admin Dashboard and will get toast messege saying login successful
+Step 3:Dashboard Contains fragments saying Customers,Inventery,Oders and Profit Management user can signout by clicking on Dashboard.
+
+![image](https://github.com/srilakshmijonnala/GDP-Group4/assets/123008514/a2bf0012-1ea8-4b00-93ca-d0d8efee1748)
+
+### **Customers:**
+If we Click on customers we will get redirected to Custumer page and all customers details will be displayed and if we click on customers we will get redirected to Chat page to respond to Customer Message.
+
+![image](https://github.com/srilakshmijonnala/GDP-Group4/assets/123008514/4dc35229-4a7d-45c5-8f61-1b486325ef65)
+
+![image](https://github.com/srilakshmijonnala/GDP-Group4/assets/123008514/4605bef1-90c3-499a-a9a6-d637f5c34cef)
+
+### **Inventory:**
+If we click on inventery on dashboard we will get redirected to inventory page where user can add new product in different categories and admin can delete and edit the product description.
+
+![image](https://github.com/srilakshmijonnala/GDP-Group4/assets/123008514/bdac5c9a-0eee-49de-84af-a49c24941273)
+
+**Adding new product:**
+To add new product we can select in which category we need to add Category admin can add name , Fix price, Quantity available, Description of the product , Date etc.
+
+![image](https://github.com/srilakshmijonnala/GDP-Group4/assets/123008514/3eff1e64-3422-47e8-a076-545825ef7245)
+
+![image](https://github.com/srilakshmijonnala/GDP-Group4/assets/123008514/3bc99c82-f6c9-4272-8eec-9dc6e2c3b40f)
+
+**Edit/Delete Product:** 
+Admin can edit product by clicking on product he can edit product and by clucking on delete he can delete the product.
+
+![image](https://github.com/srilakshmijonnala/GDP-Group4/assets/123008514/41d82dd1-bcf2-45ad-a91c-6e63f5dad760)
+
+### **Order Management:**
+If we click on Order Management on dashboard we will get redirected to Order Management page where admin can change order Status for all the orders placed.
+
+![image](https://github.com/srilakshmijonnala/GDP-Group4/assets/123008514/082642c2-23c9-4c48-9dd2-a6ba4dd9607e)
+
+User can change Order Status by clicking on the product and he can update status. 
+
+![image](https://github.com/srilakshmijonnala/GDP-Group4/assets/123008514/52a387f1-e1dc-4184-a56e-1d6cc2954546)
+
+After updating Status of the order admin will be redirected to Dashboard and will get toast message saying Order status changed successfully.
+
+![image](https://github.com/srilakshmijonnala/GDP-Group4/assets/123008514/bcc0d671-7f0d-48e4-b383-d0fb28dcccc1)
+
+### **Profit Management:**
+If we Click on Profit Management on Dash board we will get redirected to Profit Management page where admin can see all the sales Done on the app.
+
+![image](https://github.com/srilakshmijonnala/GDP-Group4/assets/123008514/7a5781c1-8509-4cb2-a351-f92edfbab4ff)
+
+Admin can set filter with Date Range as shown below
+
+![image](https://github.com/srilakshmijonnala/GDP-Group4/assets/123008514/986cac35-7d42-4a7e-bdf2-7bf8a3cada63)
+
+
+
+
+
+
