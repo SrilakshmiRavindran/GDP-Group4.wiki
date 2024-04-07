@@ -29,7 +29,9 @@ At the bottom of the page there is a Sign in button for the users who've been di
 
 ![WhatsApp Image 2024-04-05 at 9 26 19 AM (3)](https://github.com/srilakshmijonnala/GDP-Group4/assets/123008514/1f7122e9-7445-4c46-afd1-0fbf5d1ae5b9)
 
+**Login Failed Toast Message:**
 
+If the User enters the wrong Credentials the below Toast message appears to the User.
 
 ![WhatsApp Image 2024-04-05 at 9 26 20 AM](https://github.com/srilakshmijonnala/GDP-Group4/assets/123008514/0da634d4-2de5-49d0-8b3e-cfca89bffc93)
 
