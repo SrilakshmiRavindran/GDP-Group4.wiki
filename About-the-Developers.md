@@ -10,13 +10,6 @@ Welcome to the GDP-Group4 wiki!
 I’m passionate about Python by which eventually I will get landed into a python and work on Artificial Intelligence, AI has really got me thinking and I’m really interested to learn and work on it. 
 
 
-### Priyanka Bolem
-
-GitHub Username: Priyankabolem
-
-GitHub Link: https://github.com/Priyankabolem
-
-Strengths: I’m good at creativity and problem-solving abilities and effective communication. Additionally, I’m interested in continuous learning and being up to date will enhance my skills and getting better chances. Areas of improvement: I think I need to improve my coding and algorithm structures to handle complex problems. Areas of interest: I’m interested in analyzing and visualizing data and creating dashboards and analyzing trends using different techniques. External experience and skills (languages or frameworks not taught at Northwest, etc): Learned C, SQL and practiced some languages.
 
 ### Sireesha Mamillapalli
 
